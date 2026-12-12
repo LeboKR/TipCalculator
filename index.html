@@ -11,6 +11,7 @@
     <h1 class = "block text-4xl font-bold p-4 ">Tip Calculator</h1><hr class = "mb-5">
     <div class = "flex flex-col gap-4 p-4 font-semibold ">
         <form class = "flex flex-col gap-2 p-4  bg-slate-200 rounded-2xl">
+            <p id = 'correctiveMessage' class = 'font-semibold text-red-500 text-2xl m-6 flex align-center hidden'><img src = "./warning.svg" alt = 'Warning sign'>Please enter a valid bill amount and percentage amount.</p>
             <label for = 'billAmount' class="mb-2 text-3xl">Bill Amount: </label>
             <input class = "border bg-amber-50 w-3/4 rounded p-2 text-2xl" type = 'number' id = 'billAmount' name = 'billAmount' step = '1' min = '0' value = '0'>
             <label for = 'tipPercentage' class="mt-4 mb-2 text-3xl">Tip Percentage: </label>
