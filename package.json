@@ -1,12 +1,25 @@
 {
   "name": "tipcalculator",
   "version": "1.0.0",
-  "description": "",
+  "description": "A tip calculator webapp",
+  "homepage": "https://github.com/LeboKR/TipCalculator#readme",
+  "bugs": {
+    "url": "https://github.com/LeboKR/TipCalculator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LeboKR/TipCalculator.git"
+  },
   "license": "MIT",
   "author": "Lebza",
-  "type": "commonjs",
-  "main": "index.js",
+  "type": "module",
+  "main": "script.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch": "npx @tailwindcss/cli -i input.css -o output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
   }
 }
