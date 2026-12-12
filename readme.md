@@ -11,4 +11,4 @@
 ![alt text](image-2.png)
 
 # Live Demo:
-[text](https://tipcee.netlify.app/)
+[Tip Calculator](https://tipcee.netlify.app/)
